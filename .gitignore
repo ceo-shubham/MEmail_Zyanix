@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Environment variables — NEVER commit real keys
+.env
+server/.env
+
+# Build output
+dist/
+build/
+
+# Vite cache
+.vite/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files (may contain scraped/personal info)
+data/fetched/
+
+# Editor
+.vscode/
+*.swp
+*.swo
